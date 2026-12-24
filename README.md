@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello, I'm PastoralAugmentedCivet
 
-<!--
-**PastoralAugmentedCivet/PastoralAugmentedCivet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer · learning English & Estonian
 
-Here are some ideas to get you started:
+> Hey folks, I'm a security researcher. Mostly Julia. Big on robotics. 📚
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** `HTML & CSS` · `TypeScript & Next.js` · `Kotlin` · `Swift & iOS` · `C++` · `Python`
+
+### These days
+
+- 🧪 Exploring automation
+- 🔨 Building a bot for personal use
+- 📚 Learning Lua and Ruby
+
+### Who am I
+
+- 💬 Ask me about Python
+- 📍 Based in Galway
+- 🌱 Learning Lithuanian and Finnish
